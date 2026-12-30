@@ -3,3 +3,4 @@ Sitemap: https://vayuyaan13.github.io/vayuyaan/sitemap.txt
 Sitemap: https://vayuyaan13.github.io/vayuyaan/sitemap-vayuyaan.xml
 Sitemap: https://vayuyaan13.github.io/vayuyaan/sitemap-vayuyaan.txt
 Sitemap: https://vayuyaan13.github.io/vayuyaan/sitemap-index.xml
+Sitemap: https://vayuyaan13.github.io/sitemap.xml
